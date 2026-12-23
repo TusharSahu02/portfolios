@@ -1,0 +1,19 @@
+import dynamic from "next/dynamic"
+
+import { MOBILE_NAV } from "@/config/site"
+import { cn } from "@/lib/utils"
+import { Separator } from "@/components/ui/separator"
+
+const NavMobile = dynamic(() => import("@/components/nav-mobile"))
+
+export function SiteBottomNav() {
+  return (
+    <div
+      className={cn(
+        "fixed! bottom-[calc(--spacing(2)+env(safe-area-inset-bottom,0))] left-1/2 z-50 flex w-fit -translate-x-1/2 items-center bg-popover py-1 pr-1 pl-2.5 shadow-md ring ring-foreground sm:hidden dark:ring-muted-foreground"
+      )}
+    >
+      <NavMobile items={MOBILE_NAV} />
+    </div>
+  )
+}

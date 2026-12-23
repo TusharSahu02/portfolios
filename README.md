@@ -5,7 +5,7 @@ Two personal sites, one per folder, both static Next.js exports deployed on Clou
 | Folder | Site | Live | Preview |
 | --- | --- | --- | --- |
 | [`port-01`](port-01) | Portfolio with blueprint loading intro | https://portfolios-cpn.pages.dev/ | [`docs/port-01-loading.gif`](docs/port-01-loading.gif) |
-| [`port-02`](port-02) | tusharsahu.in | https://port-02.pages.dev/ | [`docs/port-02-hero.gif`](docs/port-02-hero.gif) |
+| [`port-02`](port-02) | Minimal personal site | https://port-02.pages.dev/ | [`docs/port-02-hero.gif`](docs/port-02-hero.gif) |
 
 ## port-01
 

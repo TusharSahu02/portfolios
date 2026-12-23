@@ -1,11 +1,26 @@
-# Tushar Sahu · Portfolio
+# Portfolios
 
-Personal portfolio site — AI & Full-Stack Engineer.
+Two personal sites, one per folder, both static Next.js exports deployed on Cloudflare Pages.
 
-Live: https://portfolios-cpn.pages.dev/
+| Folder | Site | Live | Preview |
+| --- | --- | --- | --- |
+| [`port-01`](port-01) | Portfolio with blueprint loading intro | https://portfolios-cpn.pages.dev/ | [`docs/port-01-loading.gif`](docs/port-01-loading.gif) |
+| [`port-02`](port-02) | tusharsahu.in | https://port-02.pages.dev/ | [`docs/port-02-hero.gif`](docs/port-02-hero.gif) |
 
-## Loading screen
+## port-01
 
-![Loading screen](docs/loading.gif)
+Blueprint-style intro overlay: boxes, rails, agent labels and a scanline draw the page, then reveal it.
 
+![port-01 loading screen](docs/port-01-loading.gif)
 
+- **Live:** https://portfolios-cpn.pages.dev/
+- **Stack:** Next.js 15 (static export) · React 19 · Tailwind CSS 3
+
+## port-02
+
+Minimal personal site with an interactive isometric TS mark that reacts to the pointer and press.
+
+![port-02 hero](docs/port-02-hero.gif)
+
+- **Live:** https://port-02.pages.dev/
+- **Stack:** Next.js 16 (static export) · React 19 · Tailwind CSS 4 · Base UI · Motion

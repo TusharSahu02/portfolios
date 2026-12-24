@@ -1,36 +1,57 @@
 # Portfolios
 
-Two personal sites, one per folder, both static Next.js exports deployed on Cloudflare Pages.
+Three personal sites, one per folder, each a static Next.js export deployed on Cloudflare Pages.
 
-| Folder | Site | Live | Preview |
-| --- | --- | --- | --- |
-| [`port-01`](port-01) | Portfolio with blueprint loading intro | https://portfolios-cpn.pages.dev/ | [`docs/port-01-loading.gif`](docs/port-01-loading.gif) |
-| [`port-02`](port-02) | Minimal personal site | https://port-02.pages.dev/ | [`docs/port-02-hero.gif`](docs/port-02-hero.gif) |
-| [`port-03`](port-03) | Bold portfolio with blue hero, experience and work rail | https://port-03.pages.dev/ | [`docs/port-03-hero.gif`](docs/port-03-hero.gif) |
-
-## port-01
-
-Blueprint-style intro overlay: boxes, rails, agent labels and a scanline draw the page, then reveal it.
-
-![port-01 loading screen](docs/port-01-loading.gif)
-
-- **Live:** https://portfolios-cpn.pages.dev/
-- **Stack:** Next.js 15 (static export) · React 19 · Tailwind CSS 3
-
-## port-02
-
-Minimal personal site with an interactive isometric TS mark that reacts to the pointer and press.
-
-![port-02 hero](docs/port-02-hero.gif)
-
-- **Live:** https://port-02.pages.dev/
-- **Stack:** Next.js 16 (static export) · React 19 · Tailwind CSS 4 · Base UI · Motion
-
-## port-03
-
-Bold blue hero with oversized lettering, experience timeline, selected work rail and contribution heatmap.
-
-![port-03 hero](docs/port-03-hero.gif)
-
-- **Live:** https://port-03.pages.dev/
-- **Stack:** Next.js 16 (static export) · React 19 · GSAP · Motion
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://portfolios-cpn.pages.dev/">
+        <img src="docs/port-01-loading.gif" alt="port-01 blueprint loading screen" width="100%" />
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://port-02.pages.dev/">
+        <img src="docs/port-02-hero.gif" alt="port-02 interactive isometric TS mark" width="100%" />
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://port-03.pages.dev/">
+        <img src="docs/port-03-hero.gif" alt="port-03 bold blue hero" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>port-01 · Blueprint portfolio</h3>
+      <p>Blueprint-style intro overlay: boxes, rails, agent labels and a scanline draw the page, then reveal it.</p>
+    </td>
+    <td valign="top">
+      <h3>port-02 · Minimal portfolio</h3>
+      <p>Minimal personal site with an interactive isometric TS mark that reacts to pointer and press.</p>
+    </td>
+    <td valign="top">
+      <h3>port-03 · Bold portfolio</h3>
+      <p>Blue hero with oversized lettering, experience timeline, selected work rail and contribution heatmap.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <p>
+        <a href="https://portfolios-cpn.pages.dev/">Live ↗</a> ·
+        <a href="port-01">Source</a>
+      </p>
+    </td>
+    <td valign="top">
+      <p>
+        <a href="https://port-02.pages.dev/">Live ↗</a> ·
+        <a href="port-02">Source</a>
+      </p>
+    </td>
+    <td valign="top">
+      <p>
+        <a href="https://port-03.pages.dev/">Live ↗</a> ·
+        <a href="port-03">Source</a>
+      </p>
+    </td>
+  </tr>
+</table>
